@@ -20,7 +20,7 @@ export const navLinks = [
 
 const experiences = [
   {
-    title:        "Full-Stack Developer",
+    title:        "Full-Stack Developer (Contract)",
     company_name: "Zana",
     date:         "May 2026 – Present",
     points: [
@@ -30,7 +30,7 @@ const experiences = [
     ],
   },
   {
-    title:        "Frontend Developer",
+    title:        "Frontend Developer (Contract)",
     company_name: "Employeeer",
     date:         "May 2025 – Present",
     points: [
@@ -40,7 +40,7 @@ const experiences = [
     ],
   },
   {
-    title:        "React Native Developer",
+    title:        "React Native Developer (Contract)",
     company_name: "Use Timon",
     date:         "Sep 2024 – Present",
     points: [
@@ -55,7 +55,7 @@ const experiences = [
     ],
   },
   {
-    title:        "React Native Developer",
+    title:        "React Native Developer (Contract)",
     company_name: "Shipbubble Inc.",
     date:         "Jun 2023 – Present",
     points: [
