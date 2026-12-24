@@ -12,8 +12,8 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link }
   <motion.a
     variants={fadeIn("up", "spring", index * 0.12, 0.6)}
     href={source_code_link}
-    target="_blank"
-    rel="noopener noreferrer"
+    target={source_code_link ? "_blank" : undefined}
+    rel={source_code_link ? "noopener noreferrer" : undefined}
     className="group block border border-zinc-200 rounded-2xl overflow-hidden hover:border-zinc-900 transition-all duration-300"
   >
     {/* Image */}
@@ -30,9 +30,11 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link }
     <div className="p-6">
       <div className="flex items-start justify-between gap-4">
         <h3 className="text-zinc-900 font-bold text-[17px] leading-snug">{name}</h3>
-        <span className="text-zinc-300 group-hover:text-zinc-900 transition-colors text-xl shrink-0 mt-0.5">
-          ↗
-        </span>
+        {source_code_link && (
+          <span className="text-zinc-300 group-hover:text-zinc-900 transition-colors text-xl shrink-0 mt-0.5">
+            ↗
+          </span>
+        )}
       </div>
       <p className="mt-2 text-zinc-500 text-sm leading-relaxed">{description}</p>
       <div className="mt-4 flex flex-wrap gap-3">
@@ -61,7 +63,7 @@ const Works = () => (
       className="mt-4 text-zinc-500 text-[17px] max-w-2xl leading-relaxed"
     >
       Real-world projects that showcase my range — from mobile apps and
-      healthcare platforms to agro-tech web services.
+      healthcare platforms to marketplaces and business software.
     </motion.p>
 
     <div className="mt-14 grid sm:grid-cols-2 gap-6">

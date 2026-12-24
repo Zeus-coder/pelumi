@@ -4,9 +4,9 @@ import { Navbar } from "@/components/index";
 import { GoogleTagManager } from "@next/third-parties/google";
 
 export const metadata: Metadata = {
-  title: "Bamisebi Pelumi — React Native Developer",
+  title: "Bamisebi Pelumi — Mobile & Full-Stack Developer",
   description:
-    "React Native mobile developer with 5 years of experience building robust and scalable mobile apps with React Native CLI and Expo.",
+    "Mobile and full-stack developer with 6 years of experience building robust and scalable apps with React Native, Expo, Next.js and Go.",
 };
 
 export default function RootLayout({

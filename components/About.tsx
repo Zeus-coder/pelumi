@@ -22,10 +22,11 @@ const About = () => {
           className="md:col-span-2 space-y-5"
         >
           <p className="text-zinc-600 text-[17px] leading-[1.85]">
-            A React Native mobile developer with 5 years of experience, driven
+            A mobile and full-stack developer with 6 years of experience, driven
             by passion and commitment to delivering robust and scalable mobile
-            apps with React Native CLI and Expo. I have tackled diverse projects
-            across fintech, healthcare, and agro-tech.
+            apps with React Native CLI and Expo, and web platforms and APIs with
+            Next.js and Go. I have tackled diverse projects
+            across fintech, healthcare, logistics, and e-commerce.
           </p>
           <p className="text-zinc-600 text-[17px] leading-[1.85]">
             I pride myself on translating complex product requirements into
@@ -46,8 +47,8 @@ const About = () => {
         >
           {[
             { label: "Location", value: "Nigeria" },
-            { label: "Experience", value: "5+ years" },
-            { label: "Specialization", value: "React Native" },
+            { label: "Experience", value: "6 years" },
+            { label: "Specialization", value: "React Native & full-stack" },
             { label: "Availability", value: "Open to remote" },
             { label: "Education", value: "B.Eng Computer Engineering, FUTA" },
             { label: "Email", value: "freshtunz58@gmail.com" },

@@ -53,7 +53,7 @@ export const Hero = () => {
           {...fadeUp(1.6)}
           className="mt-6 font-mono text-zinc-500 text-base sm:text-lg"
         >
-          React Native Developer &nbsp;·&nbsp; 5 yrs exp
+          Mobile &amp; Full-Stack Developer &nbsp;·&nbsp; 6 yrs exp
         </motion.p>
 
         {/* CTAs */}
@@ -84,6 +84,8 @@ export const Hero = () => {
             <span>Redux-Toolkit</span>
             <span>React Query</span>
             <span>Node.js</span>
+            <span>Go</span>
+            <span>PostgreSQL</span>
             <span>RudderStack</span>
             <span>Git</span>
           </div>

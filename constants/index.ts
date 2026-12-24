@@ -1,17 +1,13 @@
 import {
-  ams,
   heza,
-  black,
   dcl,
-  seren,
+  employeeer,
   azibaweb,
   azibamobile,
   jobview,
-  opil,
   ramapp,
   rangeslider,
   ridermobile,
-  uboatworx,
   valuapp,
   zana,
 } from "../assets";
@@ -32,6 +28,10 @@ const experiences = [
       "Integrated a data pipeline for analytics and event tracking, enabling enhanced data collection for user interactions, retention analysis, and app performance metrics.",
       "Optimised app flow and onboarding features, increasing customer satisfaction and app retention by 70%.",
       "Handled debugging, troubleshooting, and rolling out updates based on client feedback.",
+      "Provided architecture and technical oversight for the referral and reward program, a C#/.NET 8 service covering referral codes, milestones, leaderboards and wallet rewards.",
+      "Helped shape its design: separate read and write flows (CQRS with MediatR), Hangfire background jobs, and an outbox pattern for sending wallet rewards.",
+      "Built the referral, leaderboard and reward cash-out screens in the React Native app.",
+      "Integrated Whop top-ups with Apple Pay, confirming each payment with the backend.",
     ],
   },
   {
@@ -43,16 +43,8 @@ const experiences = [
       "Collaborated with product and business teams to integrate features for financial regulation compliance (e.g. KYC).",
       "Implemented secure authentication systems including multi-factor authentication (MFA) and encryption standards.",
       "Enhanced user experience with five major feature updates, reducing user-reported bugs by 45%.",
-    ],
-  },
-  {
-    title:        "React Developer",
-    company_name: "Agro Market Square",
-    date:         "Nov 2023 – Present",
-    points: [
-      "Built Agro Market Square's full web services — Nigeria's most accessible agro value chain platform.",
-      "Built internal platforms for product inventory and platform maintenance.",
-      "Collaborated with cross-functional teams to deliver responsive, high-quality web applications.",
+      "Upgraded the mobile app to Expo SDK 57 and React Native 0.86.",
+      "Built the warehouse orders pages for the web and admin dashboards in Next.js.",
     ],
   },
   {
@@ -80,13 +72,6 @@ const experiences = [
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Pelumi proved me wrong.",
-    name:        "Izu Areh",
-    designation: "COO",
-    company:     "Agro Market Square",
-  },
-  {
-    testimonial:
       "I've never met a mobile developer who truly cares about their clients' success and the product like Pelumi does.",
     name:        "Efosa",
     designation: "CEO",
@@ -103,18 +88,6 @@ const testimonials = [
 
 const projects = [
   {
-    name:        "Agro Market Square",
-    description: "Web-based platform streamlining Nigeria's agro supply chain and empowering stakeholders — the country's most accessible agro value chain platform.",
-    tags: [
-      { name: "react",         color: "blue-text-gradient"  },
-      { name: "firebase",      color: "green-text-gradient" },
-      { name: "tailwind",      color: "pink-text-gradient"  },
-      { name: "redux toolkit", color: "blue-text-gradient"  },
-    ],
-    image:            ams,
-    source_code_link: "https://agromarketsquare.com/",
-  },
-  {
     name:        "HeZa — Health Zone Africa",
     description: "Healthcare mobile platform connecting patients to qualified Healthcare Professionals, built with React Native CLI.",
     tags: [
@@ -123,18 +96,6 @@ const projects = [
       { name: "node",          color: "pink-text-gradient"  },
     ],
     image:            heza,
-    source_code_link: "https://healthzoneafrica.com/",
-  },
-  {
-    name:        "BlackCardChain",
-    description: "BLACKCARD integrates cryptocurrency into everyday life with staking participation in ecosystem profits.",
-    tags: [
-      { name: "nextjs",        color: "blue-text-gradient"  },
-      { name: "tailwind",      color: "green-text-gradient" },
-      { name: "framer motion", color: "pink-text-gradient"  },
-    ],
-    image:            black,
-    source_code_link: "https://www.blackcardchain.com/",
   },
   {
     name:        "Dotcircle Labs",
@@ -146,17 +107,6 @@ const projects = [
     ],
     image:            dcl,
     source_code_link: "https://dotcirclelabs.com/",
-  },
-  {
-    name:        "Serendpt",
-    description: "AI app that reads your documents aloud like a podcast, answers questions about them, and keeps a sense of humor while doing it.",
-    tags: [
-      { name: "react native", color: "blue-text-gradient"  },
-      { name: "expo",         color: "green-text-gradient" },
-      { name: "ai",           color: "pink-text-gradient"  },
-    ],
-    image:            seren,
-    source_code_link: "https://seren.guru/",
   },
   {
     name:        "Aziba",
@@ -189,17 +139,6 @@ const projects = [
     ],
     image:            jobview,
     source_code_link: "https://usejobview.netlify.app/",
-  },
-  {
-    name:        "Opil Energies",
-    description: "Marketing site for Opil Energies, building out Nigeria's CNG energy hub network for cleaner, cheaper fuel.",
-    tags: [
-      { name: "react",    color: "blue-text-gradient"  },
-      { name: "vite",     color: "green-text-gradient" },
-      { name: "tailwind", color: "pink-text-gradient"  },
-    ],
-    image:            opil,
-    source_code_link: "https://opilenergies.netlify.app/",
   },
   {
     name:        "RAM",
@@ -235,16 +174,6 @@ const projects = [
     source_code_link: "https://play.google.com/store/apps/details?id=com.shipbubble.rider&hl=en",
   },
   {
-    name:        "U-Boat Worx",
-    description: "Revamped marketing website for U-Boat Worx, the world's leading manufacturer of private submarines.",
-    tags: [
-      { name: "nextjs",   color: "blue-text-gradient"  },
-      { name: "tailwind", color: "green-text-gradient" },
-    ],
-    image:            uboatworx,
-    source_code_link: "https://uboatworx-revamp.netlify.app/",
-  },
-  {
     name:        "Valu",
     description: "Mobile app (beta) that scans a barcode or photo to instantly compare prices across retailers and alerts you when prices drop.",
     tags: [
@@ -257,13 +186,24 @@ const projects = [
   },
   {
     name:        "Zana",
-    description: "Africa's AI marketplace to buy and sell prompts, agents, datasets, and research reports with local-currency payouts.",
+    description: "Africa-focused marketplace for digital products: prompt packs, ebooks and datasets. Built the Next.js storefront and a Go API with Postgres and Redis, covering orders, seller payouts, refunds and an MCP server for sellers' AI assistants.",
     tags: [
-      { name: "nextjs",   color: "blue-text-gradient"  },
-      { name: "tailwind", color: "green-text-gradient" },
+      { name: "go",       color: "blue-text-gradient"  },
+      { name: "nextjs",   color: "green-text-gradient" },
+      { name: "postgres", color: "pink-text-gradient"  },
     ],
     image:            zana,
-    source_code_link: "https://usezana.netlify.app/",
+    source_code_link: "https://usezana.app/",
+  },
+  {
+    name:        "Employeeer",
+    description: "HR and business management platform that brings people, finances, projects and recruitment into one place. Built the Next.js frontend.",
+    tags: [
+      { name: "nextjs",     color: "blue-text-gradient"  },
+      { name: "typescript", color: "green-text-gradient" },
+    ],
+    image:            employeeer,
+    source_code_link: "https://employeeer.com/",
   },
 ];
 
