@@ -20,6 +20,26 @@ export const navLinks = [
 
 const experiences = [
   {
+    title:        "Full-Stack Developer",
+    company_name: "Zana",
+    date:         "May 2026 – Present",
+    points: [
+      "Built the Next.js storefront, seller dashboard and admin console for an Africa-focused digital products marketplace.",
+      "Rebuilt the backend from Node.js to Go with Postgres and Redis, covering orders, seller payouts and refunds.",
+      "Built an MCP server that lets sellers connect their AI assistants to their store.",
+    ],
+  },
+  {
+    title:        "Frontend Developer",
+    company_name: "Employeeer",
+    date:         "May 2025 – Present",
+    points: [
+      "Built most of the Next.js and TypeScript frontend for an HR and business management platform.",
+      "Built the calendar with public booking pages, and the settings for connecting an AI assistant.",
+      "Built the marketing site with another developer, and an internal admin console for managing companies and plans.",
+    ],
+  },
+  {
     title:        "React Native Developer",
     company_name: "Use Timon",
     date:         "Sep 2024 – Present",
