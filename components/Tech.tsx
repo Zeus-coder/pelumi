@@ -21,13 +21,17 @@ const skillGroups = [
   },
   {
     category: "Languages",
-    skills: ["TypeScript", "JavaScript"],
+    skills: ["TypeScript", "JavaScript", "Go"],
   },
   {
     category: "Tools & Platforms",
     skills: [
       "Node.js",
       "RESTful APIs",
+      ".NET (architecture)",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
       "Git",
       "RudderStack",
       "Xcode",

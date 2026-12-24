@@ -20,7 +20,7 @@ export default function Homepage() {
       <footer className="border-t border-zinc-100 py-10">
         <div className="max-w-7xl mx-auto px-6 sm:px-16 flex flex-col sm:flex-row justify-between items-center gap-3">
           <span className="font-mono text-zinc-400 text-xs">
-            Bamisebi Pelumi — React Native Developer
+            Bamisebi Pelumi — Mobile &amp; Full-Stack Developer
           </span>
           <span className="font-mono text-zinc-300 text-xs">
             Built with Next.js · {new Date().getFullYear()}
